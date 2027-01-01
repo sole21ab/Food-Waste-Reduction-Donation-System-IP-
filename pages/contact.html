@@ -4,11 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact &mdash; Food Waste Reduction and Donation System</title>
+<link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 <header>
 <h1>Contact</h1>
-<img src="../images/logo.png" alt="Food Waste Reduction and Donation System logo" width="200" height="300">
+<img src="../images/logo.png" alt="Food Waste Reduction and Donation System logo" width="200" height="300" class="hero-image">
 </header>
 
 <nav>
@@ -24,6 +25,7 @@
 <li><a href="delivery-management.html">Delivery Management</a></li>
 <li><a href="urgent-food.html">Urgent Food</a></li>
 <li><a href="reports.html">Reports</a></li>
+<li><a href="css-demonstrations.html">CSS Demonstrations</a></li>
 </ul>
 </nav>
 
@@ -40,7 +42,7 @@
 
 <section>
 <h2>Contact Form</h2>
-<form action="#" method="post">
+<form action="#" method="post" class="form-container">
 <fieldset>
 <legend>Send a Message</legend>
 <div>
@@ -63,9 +65,11 @@
 <input type="checkbox" id="contact-terms" name="contact-terms" required>
 <label for="contact-terms">I agree that this is a structural form and no data will be stored until the Java stage.</label>
 </div>
+<div class="button-group">
 <button type="submit">Submit</button>
 <button type="reset">Reset</button>
 <button type="button">Preview Message (not functional in HTML stage)</button>
+</div>
 </fieldset>
 </form>
 </section>
